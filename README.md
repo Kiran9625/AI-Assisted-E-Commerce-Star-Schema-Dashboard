@@ -19,4 +19,4 @@ An e-commerce company operating across five Indian regions (`North`, `East`, `So
 
 ## How to Run Locally
 1. Clone or download this repository.
-2. Open `index.html` (or `vibe_analysis_dashboard.html`) directly in any modern web browser—no backend server or database setup required.
+2. Open 'https://kiran9625.github.io/AI-Assisted-E-Commerce-Star-Schema-Dashboard/' directly in any modern web browser—no backend server or database setup required.
