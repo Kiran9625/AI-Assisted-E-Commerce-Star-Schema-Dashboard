@@ -2,6 +2,17 @@
 
 An end-to-end Data Analytics & Business Intelligence portfolio project demonstrating the complete workflow from raw e-commerce CSV extracts to a cleaned **Star Schema** analytical model and a self-contained **Interactive Executive Dashboard**.
 
+## 🤖 AI-Assisted Data Analytics Workflow (Built with Gemini AI)
+
+This project demonstrates **AI-Augmented Data Analysis ("Vibe Analysis")**—using **Gemini AI** as an analytical co-pilot to accelerate the end-to-end Business Intelligence lifecycle without sacrificing data-modeling rigor.
+
+Instead of spending hours on manual boilerplate setup, I used structured prompt engineering with Gemini AI to execute and verify every stage of the pipeline:
+
+1. **Automated Data Profiling & Anomaly Detection:** Audited 4 raw CSV tables (`13,409` orders, `2,010` customers, `100` products, `20` regions) to uncover 10 duplicate customer IDs, a truncated record (`O013409`), 9 unparseable dates, 7 negative-quantity returns, and 12 category/sub-category mismatches.
+2. **Star-Schema Dimensional Modeling:** Designed and generated clean, normalized star-schema tables (`fact_orders`, `dim_customers`, `dim_products`, `dim_date`) with audit flags (`is_return`, `is_invalid_date`, `is_category_mismatch`) to preserve data lineage.
+3. **Business Insight Synthesis:** Queried the cleaned model to identify top revenue SKUs, regional profitability across 5 territories, 24-month seasonality trends, and high-revenue/low-margin leakage products.
+4. **Interactive Web Dashboard Development:** Generated a self-contained HTML5/CSS3/Chart.js dashboard (`index.html`) with live Year, Region, and Category slicers deployed on GitHub Pages.
+
 ## Business Scenario
 An e-commerce company operating across five Indian regions (`North`, `East`, `South`, `West`, `Central`) needed unified visibility into revenue, profitability, product margin leakage, and regional performance across **13,408 transactions** (2024–2025).
 
