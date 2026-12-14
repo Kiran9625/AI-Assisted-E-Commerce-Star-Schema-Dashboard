@@ -17,6 +17,5 @@ An e-commerce company operating across five Indian regions (`North`, `East`, `So
 * **Regional Performance:** `North` ($929.4K profit), `East` ($926.1K profit), and `South` ($908.4K profit) generate **76.0%** of total company profit ($3.64M), with `South` achieving the highest regional profit margin (**23.20%**).
 * **Margin Watchlist:** High-volume SKUs such as `Cookware Product 89 (P0089)` ($264.6K revenue, **9.71%** margin) and `Mobiles Product 66 (P0066)` ($249.5K revenue, **12.15%** margin) drive top-line sales but dilute net margins.
 
-## How to Run Locally
-1. Clone or download this repository.
-2. Open 'https://kiran9625.github.io/AI-Assisted-E-Commerce-Star-Schema-Dashboard/' directly in any modern web browser—no backend server or database setup required.
+## How to Run dashboard
+Open 'https://kiran9625.github.io/AI-Assisted-E-Commerce-Star-Schema-Dashboard/' directly in web browser.
