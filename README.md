@@ -2,7 +2,7 @@
 
 An end-to-end Data Analytics & Business Intelligence portfolio project demonstrating the complete workflow from raw e-commerce CSV extracts to a cleaned **Star Schema** analytical model and a self-contained **Interactive Executive Dashboard**.
 
-## 🤖 AI-Assisted Data Analytics Workflow (Built with Gemini AI)
+##  AI-Assisted Data Analytics Workflow (Built with Gemini AI)
 
 This project demonstrates **AI-Augmented Data Analysis ("Vibe Analysis")**—using **Gemini AI** as an analytical co-pilot to accelerate the end-to-end Business Intelligence lifecycle without sacrificing data-modeling rigor.
 
